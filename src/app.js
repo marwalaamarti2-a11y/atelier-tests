@@ -26,3 +26,4 @@ app.post('/login', (req, res) => {
 });
 
 module.exports = app;
+app.disable('x-powered-by');
